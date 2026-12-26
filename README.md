@@ -1,57 +1,69 @@
-# Hi 👋, I'm Srushti Satalkar
+Hi 👋, I'm Srushti Satalkar
+Data Engineer | Python • SQL • Apache Airflow • dbt • BigQuery • Snowflake
 
-### Data Engineer | Python • SQL • Airflow • BigQuery • dbt • PySpark
+I build reliable data pipelines, scalable ETL/ELT workflows, and cloud-based data solutions.
 
-Data Engineer with **2+ years of production experience** building and optimizing
-ETL/ELT pipelines, cloud data platforms, and data workflows.
+My work focuses on data ingestion, orchestration, transformation, warehouse optimization, and building maintainable data systems. I enjoy solving practical engineering problems, improving pipeline reliability, and making data workflows more efficient.
 
-Currently working as an **Associate Analyst - Data Engineer at Rudder Analytics, Pune**.
+🛠️ Tech Stack
 
-### 🚀 Impact
+Languages
 
-- ⚡ Reduced query execution time by **70%** (~3 min → ~50 sec)
-- 💾 Reduced BigQuery data scanned by **71%** (34 GB → 10 GB)
-- 🔄 Migrated **50 production workflows** from cron to Apache Airflow
-- 🗃️ Built pipelines across **150+ production tables**
-- 🔌 Integrated **7+ data sources** including Shopify, GA4, Meta, Klaviyo & Amazon
-- 💰 Reduced BigQuery costs by **20%**
+Python, SQL, Bash
 
-### 🛠️ Tech Stack
+Data Engineering & Processing
 
-**Languages:** Python, SQL
+Apache Airflow, dbt, Apache Spark, PySpark
+ETL/ELT, Data Modeling, Dimensional Modeling
+Incremental Loading, SCD Type 1/2, Data Quality
 
-**Data Engineering:** Apache Airflow, dbt, PySpark, Apache Spark, ETL/ELT,
-Data Modeling, Data Quality, REST APIs
+Cloud & Data Warehousing
 
-**Cloud:** GCP, BigQuery, GCS, Cloud Functions, IAM
+Google Cloud Platform (GCP), BigQuery, Google Cloud Storage
+Snowflake, AWS, Azure
 
-**Tools:** Git, GitHub Actions, CI/CD, Power BI, Selenium, Apache NiFi,
-Airbyte, Talend
+Data Integration & Backend
 
-### 📌 What I Like Building
+Airbyte, Talend, Apache NiFi
+REST APIs, FastAPI, JSON Processing
 
-- Production ETL/ELT pipelines
-- Reliable API ingestion systems
-- Airflow orchestration & automation
-- BigQuery performance & cost optimization
-- Data quality & validation frameworks
-- Scalable data processing with PySpark
+Tools & DevOps
 
-### 🏆 Highlights
+Git, GitHub Actions, CI/CD, Linux
+Databricks, Power BI
+⚙️ Areas of Interest
+Building production-grade ETL/ELT pipelines
+API-based data ingestion and integration
+Workflow orchestration with Apache Airflow
+Data transformation and modeling with dbt
+Cloud data warehousing and query optimization
+Data quality, validation and pipeline reliability
+Distributed data processing with PySpark
+🚀 Selected Engineering Highlights
+Built multi-source data pipelines integrating enterprise APIs and cloud storage.
+Migrated production workflows to Apache Airflow with CeleryExecutor and Redis.
+Optimized BigQuery queries and reduced data processing costs.
+Developed incremental data models and dimensional data warehouse solutions.
+Built automated data validation and reconciliation frameworks.
+📂 Featured Project
 
-- 🥇 Best Paper Award — ICCUBEA 2024
-- 🏅 Finalist — Persistent All India Hackathon
-- 🏅 Finalist — Datathon '23
-- 🎓 B.E. Computer Engineering — **9.01/10**
+SkyPoints – Airline Loyalty ETL Pipeline
 
-### 🤝 Let's Connect
+Python • Snowflake • Azure • SQL
 
-📧 **srushtisatalkar.3@gmail.com**
+Built a multi-layer ELT pipeline ingesting data from Azure Blob Storage into Snowflake.
+Implemented JSON parsing, dimensional modeling and SCD Type 1/2 processing.
+Designed idempotent MERGE workflows and automated data quality validations.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/srushti-satalkar-9962a3221)
+Explore Repository
 
-💻 [GitHub](https://github.com/SrushtiSatalkar)
-
----
-
-*Building reliable data systems, one pipeline at a time.* 🚀
+🏆 Achievements & Recognition
+🥇 Best Paper Award – IEEE ICCUBEA 2024
+📄 IEEE Publication – Real-time assistive object detection using YOLOv8
+🏅 Finalist – Persistent All India Hackathon
+🏅 Finalist – Datathon '23
+🎓 B.E. Computer Engineering – SGPA: 9.01/10
+🤝 Let's Connect
+📧 Email: srushtisatalkar.3@gmail.com
+💼 LinkedIn: Connect with me
+💻 GitHub: Explore my repositories
